@@ -1,5 +1,7 @@
 SITUATION
 
+Feature to allow a customer to be able to set a pickup date for any of their orders is required. In order to achieve it basic infrastructure needs to be created a simple view where a method to change the pickup date should be callled.
+
 DESIGN
 
 A simple page to view all orders by user was created
